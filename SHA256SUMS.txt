@@ -1,0 +1,3 @@
+9d484b02c7356fcd0a3ba2eab7db8599916c16289fa6cb58d3d5d39428b53125  life-advice-guide.pdf
+56a46b02a4bb57a92da10782b8ccda0edf634f529820c08f03ddc26e16f95240  life-advice-guide.epub
+538bf78f98418e2f9fa91e356078c8bfb1778462caa724af42b5fe3badc99c4a  COPYRIGHT.md
